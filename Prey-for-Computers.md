@@ -1,7 +1,7 @@
 
 # Architecture
 
-![](http://cloud.lemavri.com/index.php/apps/files_sharing/ajax/publicpreview.php?x=3360&y=1902&a=true&file=Components.png&t=GebgCZj1Nd5HcX6&scalingup=0)
+![](http://cloud.lemavri.com/index.php/apps/files_sharing/ajax/publicpreview.php?x=3360&y=1814&a=true&file=Components.png&t=GebgCZj1Nd5HcX6&scalingup=0)
 
 ## NET
 
